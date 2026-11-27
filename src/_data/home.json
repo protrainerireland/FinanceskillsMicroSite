@@ -1,52 +1,60 @@
 {
-    "sections":[
+    "sections": [
         {
             "id": "top",
-            "link": "/#top", 
-            "text": "Home",  
+            "link": "/",
+            "text": "Home",
             "type": "placeholder"
-        }, 
+        },
         {
-            "id": "banner", 
-            "link": "no", 
-            "type": "banner", 
-            "title": "Finance Skills Training Courses Ireland", 
-            "subtitle": "Contact us for all your Finance Skills training requirements", 
-            "background": "img/ground@-min.png",
-            "image": "svg/undraw_finance_re_gnv2.svg"
-        },   
-        {
-            "id": "keywordtext",
-            "link": "/#keywordtext", 
-            "text": "About", 
-            "title": "About", 
-            "type": "keywordtext",
-            "image": "/svg/Code Version Control.svg", 
-            "imagePosition": "right",
-            "content":{
-                "title": "The language of business...",
-                "text":[
-                    "Finance is the language of business and is a simple skill for non-financial managers to learn. Understanding how finance works in business is a core skill for all levels of management. Yet, there is more time wasting, misunderstandings and miscommunications around this critical area than any other business discipline.",
-                    "Financial literacy is a core skill which radically improves effectiveness in all aspects of management: collaborating with others, making smart decisions, communicating with accountants and seeing the “big picture” at meetings."
-                ] 
+            "id": "banner",
+            "link": "no",
+            "type": "banner",
+            "title": "Finance Skills Training Courses Ireland",
+            "subtitle": "Practical, instructor-led training in-person at our Dublin, Cork and Limerick offices, at your premises nationwide or live online. Learn to read the numbers, build budgets and financial models, and keep cash flowing, without the accountancy jargon.",
+            "illustration": {
+                "src": "/img/undraw-budgeting.svg?v=1",
+                "width": 960,
+                "height": 439
             }
         },
         {
-            "id": "summary",
-            "link": "/#summary", 
-            "text": "Why Attend?", 
-            "title": "Why Attend?", 
-            "type": "keywordtext",
-            "image": "", 
-            "imagePosition": "right",
-            "imageWidth": 300, 
-            "content":{
-                "title": "Why attend one of our Finance Skills courses?",
-                "text":[
-                    "<a href=/courses>Our courses</a> remove the jargon of accountancy. We use the most learner-friendly techniques, to create an effective and enjoyable learning environment. Where necessary, we provide dedicated software applications which participants take back to their workplace. This guarantees that they can implement the learning and techniques in the “real world”.",
-                    "Our flexible, active-learning programme is the quickest and most enjoyable way for non-financial managers to speak the language and use the concepts. To perform effectively, managers need a clear visibility of how their decisions effect profit and cash flow. For many, production of budgets and financial projections is also vital."
-                ]
+            "id": "about",
+            "link": "/#about",
+            "text": "About",
+            "title": "About our Finance Skills courses",
+            "type": "text",
+            "content": [
+                "Finance is the language of business, and it is a skill any manager can learn. Understanding how decisions affect profit and cash flow makes you more effective in every part of your role: working with colleagues, making sound decisions, talking to accountants and seeing the bigger picture in meetings. Yet few areas of business cause more wasted time and misunderstanding.",
+                "Our instructor-led <a href=/courses/>courses</a> remove the jargon. They run from one-day workshops on finance for non-financial managers, lean business finance and building financial models in Excel to a two-day programme for credit management teams. Every course is practical and hands-on, and where it helps, you take the software home so you can use what you learn in your own work."
+            ],
+            "illustration": {
+                "src": "/img/undraw-business-plan.svg?v=1",
+                "width": 960,
+                "height": 654
             }
-        } 
-    ] 
+        },
+        {
+            "id": "testimonials",
+            "link": "/#testimonials",
+            "text": "Testimonials",
+            "type": "quotes",
+            "title": "What our attendees say",
+            "content": {
+                "quotes": []
+            }
+        },
+        {
+            "id": "get-started",
+            "link": "no",
+            "type": "cta",
+            "title": "Find the right Finance Skills course for you",
+            "content": "From a one-day introduction to finance for non-financial managers to in-depth courses for credit control teams and financial modellers. See what each course covers, then book a date in Dublin, Cork or live online.",
+            "actions": [
+                { "text": "Browse courses", "link": "/courses/" },
+                { "text": "See course dates", "link": "/schedule/" }
+            ],
+            "note": "Training a team? We can run any course at your premises or online, on dates that suit you. <a href=\"#contact\">Contact us</a>"
+        }
+    ]
 }
